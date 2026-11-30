@@ -3,7 +3,7 @@ Parts you can plug into an adapter or PC to configure and use.
 
 ## Left Block
 
-**Gear Shifter**<br/>
+**Gear Lever**<br/>
 If not using a digital shifter.
 |Part|Price|Notes|
 |---|---|---|
@@ -11,6 +11,10 @@ If not using a digital shifter.
 |[PC USB Sim Racing Shifter 6+R H Gear](https://www.ebay.com/itm/397996714930?_trksid=p2332490.c101875.m1851&itmprp=cksum%3A3979967149309a7c70a02a8a46d8ad43124840099207%7Cenc%3AAQALAAABABATtG8Mq9gsG2uQBtJHQj1FrY%252B%252F17xUSS%252F0fjfy%252BW8LCsT8QDfmB2gOzjWfrOtn9RTXYFX4RU7OwwpbmsQcoI5Y7UpvQ9yIi5x7vdNY4W0Bzprf4H7iQllfQXYISkN78M2L46JusDu1Ss4fLy9vhyLZGqU0tNQ942bnwzW1232RVsEucV9pXonl6scw9kQ3AtyP%252BjN3x6H95sWH13NGfXXH2AaLyHWAHldYw84rnftnFAmTfIU317drWh%252BhdCDvuqzl%252Bmz0mY9G%252B8uQP8M1yU8gIHVaXaOXsoF8f9pGkdYoIIVsNWzKggu6S72WdAQYj%252Bx9OvCYbZdNe06b7GYQSwc%253D%7Campid%3APLP_CLK%7Cclp%3A2332490&itmmeta=01M3VZ9P71FEXTNXDAXMNK4MCN)|36.99 USD||
 |[Left-Handed USB Truck Simulator Gearshift Knob Fit](https://www.aliexpress.us/item/3256812072086072.html)|32 USD|Aliexpress Item
 |[Logitech G Driving Force Shifter](https://www.amazon.com/dp/B00Z0UWV3O?lv=shuf&channelId=500&plpRedirect=mhFallback&th=1)|44-59 USD| There are multiple versions of this shifter, but it does not come with a USB connector. Dave Madison has tutorials on making USB adapters for three variants [G923 / G920 / G29](https://www.youtube.com/watch?v=yLL9XBgx8bs), [G25](https://www.youtube.com/watch?v=BVbpuYmPmm0), [G27](https://www.youtube.com/watch?v=1yXbaHrBhXQ)
+
+**Throttle Axis as Gear Lever**
+* Use one of the sliders or throttles from left or right joysticks, map the axis positions to each of the Gear positions. Each positions would be the full output of the throttle divided by 7.
+* A dedicated HOTAS throttle could also be used to do this.
 
 
 **Left-Handed Joystick**<br/>
@@ -25,6 +29,8 @@ Best if the joystick here has a hatstick or hatswitch for the sightchange, a but
 |[URSA MINOR Airline Joystick Right Handed](https://winctrl.com/view/goods-details.html?id=559)|62 USD|16 buttons, 1 throttle, hatswitch|Adjustable
 |[Saitek Aviator Dual Throttle Joystick](https://www.amazon.com/dp/B000I62PEK?lv=shuf&channelId=500&plpRedirect=mhFallback)|20-62 USD||Ambidextrous, PC, PS3 and Xbox 360 models, PC model has toggle switches
 |[Gladiator NXT EVO ‘Space Combat Edition’ - Left Hand (US)](https://vkbsimcontrollers.com/products/gladiator-nxt-evo-space-combat-edition-left-hand-us)|139.00|
+
+**Mouse as Right Joystick**
 
 
 **Toggle Switches**<br/>
@@ -58,7 +64,6 @@ If not using a digital tuner. You can do one of the following:
 
 **Right Handed Non-Centering Joystick**<br/>
 Non-Centering is not an absolute requirement for the right joystick, but does reflect the original controller better.
-
 Any joystick that only uses one spring can be easily modded to be non centering.
 
 Sub Weapon Fire bound to trigger, Main Weapon Fire and Lock-On bound to thumb buttons.
@@ -68,6 +73,9 @@ Sub Weapon Fire bound to trigger, Main Weapon Fire and Lock-On bound to thumb bu
 |[Gladiator NXT EVO ‘Space Combat Edition’ - Right Hand](https://vkbsimcontrollers.com/products/gladiator-nxt-evo-space-combat-edition-right-hand-us)|139.00 USD||Comes with tools to remove spring
 | Logitech WingMan Force 3D|15-40 USD||Force Feedback, this model or a similar one was used on Prototypes of the Steel Battalion Controller.
 | SideWinder 2 Force Feedback||||
+
+**Mouse as Right Joystick**
+
 
 
 **Buttons**<br/>
