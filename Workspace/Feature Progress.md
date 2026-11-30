@@ -28,3 +28,26 @@
   * **SimConfig Working** Forward Y Axis for Accelerator, Backward Y Axis for Break
   * Secondary analog triggers for any.
   * **SimConfig Working** As mentioned before Slide-Step can be put to a button instead of an analog control.
+
+
+|Control Scheme|Left Block|Middle Block|Right Block|Pedals|Notes|
+|---|---|---|---|---|---|
+|Original Controller||||Conneted Pedals or separate HID pedals
+|Keyboard and Mouse|Keyboard|Keyboard|Mouse||
+|Keyboard and Dual Mouse|Mouse|Keyboard|Mouse||
+|Mouse+KB+Joystick|Mouse/Joystick|Keyboard|Mouse/Keyboard||
+|KB+Dual Joystick|Joystick|Keyboard|Joystick
+|KB+Dual Joystick + Throttle|Throttle+Joystick|Keyboard|Joystik||
+|KB+Throttle and Joystick|Throttle|Keyboard|Joystick
+
+
+Original Controller
+Original Controller + other HID
+Mouse+KB
+Dual Mouse+KB
+Mouse+KB+Joystick/Flightick
+KB+Dual Joystick
+KB+Dual Joystick + Throttle(s) 
+KB+Throttle and Joystick
+Wheelstick+HID
+Maybe a checkbox for Gear Shifter and Pedals 
