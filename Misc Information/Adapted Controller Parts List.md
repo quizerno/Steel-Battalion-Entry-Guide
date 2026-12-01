@@ -30,8 +30,9 @@ Best if the joystick here has a hatstick or hatswitch for the sightchange, a but
 |[Saitek Aviator Dual Throttle Joystick](https://www.amazon.com/dp/B000I62PEK?lv=shuf&channelId=500&plpRedirect=mhFallback)|20-62 USD||Ambidextrous, PC, PS3 and Xbox 360 models, PC model has toggle switches
 |[Gladiator NXT EVO ‘Space Combat Edition’ - Left Hand (US)](https://vkbsimcontrollers.com/products/gladiator-nxt-evo-space-combat-edition-left-hand-us)|139.00|
 
-**Mouse as Right Joystick**
-
+**Mouse as Left Joystick**
+Rotation can be mapped to the X axis.
+Additional buttons can be mapped as you see fit.
 
 **Toggle Switches**<br/>
 Any of the push buttons from the joysticks will work as substitutes. 
@@ -75,7 +76,9 @@ Sub Weapon Fire bound to trigger, Main Weapon Fire and Lock-On bound to thumb bu
 | SideWinder 2 Force Feedback||||
 
 **Mouse as Right Joystick**
-
+For aiming, the mousee cursor has to be tracked  so that the relative position is understood. 
+If using with a controller adapter, the mousee cursor has to be tracked [See examples](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/Adapter%20Configuration%20Files/ogx360_t4%20configurations/Home%20Build/steelbattalionHB.cpp) 
+If playing on PC, the technical issues are resolved.
 
 
 **Buttons**<br/>
