@@ -2,30 +2,28 @@
 ### DIY Custom Controller Parts
 
 
-### Left Block
-
-
 
 **Gear Shifter**
-Futaba 8 Position Slide Switch SP8T,
-
-
-**Left Handed Joystick**
+* Futaba 8 Position Slide Switch SP8T
+* [3D Printable Gear Shifter by AChaveVirou](https://cults3d.com/en/3d-model/gadget/diy-h-shifter-manual-and-sequential-usb-shifter-usb)
 
 **Toggle Switches**
+*  MTS-101 2 Position Toggle Switch Kit 2 Pin SPST ON-OFF 6A 125VAC
 
-## Middle Block
-
-**Buttons**
-Consult the keyboard matrixes section to 
+**Buttons and Keyboard Key Switches**
+Push buttons can be soldered to a solderable breadboard, Key Switches will need a proper PCB player.
 
 **Tuner Dial**
-Rotary Encoder 
-https://www.ebay.com/itm/307061688643?_skw=rotary+encoder&itmmeta=01M3W31D3TX9N35BAKZERAG08T&hash=item477e4d8943:g:DAEAAeSwmkxqVVhY&itmprp=enc%3AAQALAAAA0GfYFPkwiKCW4ZNSs2u11xBhahneX1U1uD%2Bv%2B2hVFat4CgswNXD%2BEPzx4CdkFx6iLFv6UfF9TL3CsrhNDQTsudrFPrWgWL%2Bo6%2Fqngp0eXvzNLkEzSQolYbR94IF5s3md2wJ11I9YqNA0Z1bCe3RYUIecKE%2Fblk8KUtmU5SsfhdTbmXonbjBIaAwt%2B14jsqzJGvo1gzPsYtjzHqScCB76LtBkY6BLE8Pzj6qPJaqNUtONfcuWV1ACwglg44jlZ2uPWar%2BcNb5v5SLDbucJUTYK88%3D%7Ctkp%3ABk9SR6TShYOfaA
+* KY-040 360° Rotary Encoder 
 
+## 3D Printable Joystick Options
 
-
-## Right Block
-
-**Right Handed Non-Centering Joystick**
-https://cults3d.com/en/3d-model/game/flight-sim-joystick-with-hall-effect-sensors-and-arduino?__cf_chl_rt_tk=49Emc7d9LhcWv3dNbj4bn_GMIUfOJbNplHWfh1jNwsU-1790873291-1.0.1.1-laGxTOKQfH3miu4HjD_3tMeTHwYchZLg.zSqEBGvW6Y
+* [TheSimNet](https://cults3d.com/en/users/TheSimNet/3d-models)
+* [Akaki](https://www.thingiverse.com/thing:4576634) ([3DCult's link](https://cults3d.com/en/3d-model/game/flight-sim-joystick-with-hall-effect-sensors-and-arduino?__cf_chl_rt_tk=49Emc7d9LhcWv3dNbj4bn_GMIUfOJbNplHWfh1jNwsU-1790873291-1.0.1.1-laGxTOKQfH3miu4HjD_3tMeTHwYchZLg.zSqEBGvW6Y)_
+  * [Jordankkoyman's remix of the above](https://github.com/jordankooyman/3D-Printed-DIY-Joystick)
+  * 
+* [Adam_Si](https://makerworld.com/en/models/576583-diy-joystick-parametric#profileId-2707654)
+* [Adam Freeman](https://www.myminifactory.com/object/3d-print-digital-arcade-flightstick-3-the-raptor-stl-version-222262)
+* [LazyLime](https://cults3d.com/en/3d-model/gadget/lazylime-s-joystick)\
+* [TheRaelNoisyBoi](https://github.com/TheRaelNoisyBoi/DIY-HOTAS-Ecosystem) (DIY HOTAS Ecosystem)
+* [XDr4g0nX](https://www.thingiverse.com/thing:1810592) (Throttle)
