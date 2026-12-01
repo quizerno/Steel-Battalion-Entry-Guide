@@ -1,8 +1,6 @@
 
 ### DIY Custom Controller Parts
 
-
-
 **Gear Shifter**
 * Futaba 8 Position Slide Switch SP8T
 * [3D Printable Gear Shifter by AChaveVirou](https://cults3d.com/en/3d-model/gadget/diy-h-shifter-manual-and-sequential-usb-shifter-usb)
@@ -10,11 +8,12 @@
 **Toggle Switches**
 *  MTS-101 2 Position Toggle Switch Kit 2 Pin SPST ON-OFF 6A 125VAC
 
-**Buttons and Keyboard Key Switches**
-Push buttons can be soldered to a solderable breadboard, Key Switches will need a proper PCB player.
-
 **Tuner Dial**
 * KY-040 360° Rotary Encoder 
+
+**Buttons and Keyboard Key Switches**
+Push buttons can be soldered to a solderable breadboard, Key Switches will need a proper circle board designed for the corresponding switch.
+
 
 ## 3D Printable Joystick Options
 
