@@ -18,7 +18,7 @@ Push buttons can be soldered to a solderable breadboard, Key Switches will need 
 ## 3D Printable Joystick Options
 
 * [TheSimNet](https://cults3d.com/en/users/TheSimNet/3d-models)
-* [Akaki](https://www.thingiverse.com/thing:4576634) ([3DCult's link](https://cults3d.com/en/3d-model/game/flight-sim-joystick-with-hall-effect-sensors-and-arduino?__cf_chl_rt_tk=49Emc7d9LhcWv3dNbj4bn_GMIUfOJbNplHWfh1jNwsU-1790873291-1.0.1.1-laGxTOKQfH3miu4HjD_3tMeTHwYchZLg.zSqEBGvW6Y)_
+* [Akaki](https://www.thingiverse.com/thing:4576634) ([3DCult's link](https://cults3d.com/en/3d-model/game/flight-sim-joystick-with-hall-effect-sensors-and-arduino?__cf_chl_rt_tk=49Emc7d9LhcWv3dNbj4bn_GMIUfOJbNplHWfh1jNwsU-1790873291-1.0.1.1-laGxTOKQfH3miu4HjD_3tMeTHwYchZLg.zSqEBGvW6Y))
   * [Jordankkoyman's remix of the above](https://github.com/jordankooyman/3D-Printed-DIY-Joystick)
 * [Adam_Si](https://makerworld.com/en/models/576583-diy-joystick-parametric#profileId-2707654)
 * [Adam Freeman](https://www.myminifactory.com/object/3d-print-digital-arcade-flightstick-3-the-raptor-stl-version-222262)
