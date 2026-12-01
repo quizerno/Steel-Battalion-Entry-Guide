@@ -4,7 +4,7 @@
 #include "xid.h"
 
 //Steel Battalion Home Build Input Configuration for ogx360_t4
-//Provided by Quizerno
+//Provided by Quizerno, edited from the initial build
 //This build will provide the settings for a MIDDLE BLOCK represented by a full length keyboard
 //For building, you must
 //1. Rename this file to steelbattalion.cpp and put it in the src folder
@@ -74,7 +74,7 @@ void steelbattalion_task(uint8_t type_index, KeyboardController *kb, MouseContro
       //  if (sb_data.aimingY > 50000)          sb_data.sightChangeY = 8000;
       //  if (sb_data.aimingY < 14000)          sb_data.sightChangeY = -8000;
 
-      //unchanged from default config
+    //unchanged from default config
         if (is_key_pressed(KEY_W, 0))         sb_data.rightPedal  = 0xFFFF;
         if (is_key_pressed(KEY_S, 0))         sb_data.middlePedal = 0xFFFF;
         if (is_key_pressed(KEY_SPACE, 0))     sb_data.leftPedal = 0xFFFF;
@@ -82,11 +82,10 @@ void steelbattalion_task(uint8_t type_index, KeyboardController *kb, MouseContro
         if (is_key_pressed(KEY_D, 0))         sb_data.rotationLever = INT16_MAX;
 
 
-    //Digital Gear Shifter
+     //Digital Gear Shifter
         if (is_key_pressed(KEY_TAB, 1))         sb_data.gearLever -= (sb_data.gearLever > 7) ? 1 : 0;
         if (is_key_pressed(KEY_LEFTSHIFT, 1))         sb_data.gearLever += (sb_data.gearLever < 13) ? 1 : 0;
-
-
+     //Digital Tuner Dial
             if (is_key_pressed(KEY_E, 1))    sb_data.tunerDial += (sb_data.tunerDial < 15) ? 1 : -15;
             if (is_key_pressed(KEY_Q, 1))  sb_data.tunerDial -= (sb_data.tunerDial > 0) ? 1 : -15;
             if (is_key_pressed(KEY_1, 0))     sb_data.dButtons[1] |= CXBX_SBC_GAMEPAD_W1_COMM1;
