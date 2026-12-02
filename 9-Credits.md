@@ -14,7 +14,7 @@
 * Shopcreeper
 * PetalCourt
 * Tenfresh
-* anynumbers
+* andynumbers
 * hardy
 * JayXbox
 * RazorStoJ
