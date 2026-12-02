@@ -21,7 +21,7 @@ Entries marked in bold are referenced by the guide.
  7. (Github) [faha332's ControllerTester_CLI](https://github.com/faha223/SteelBattalionControllerTester_CLI)
     
 ## Xbox Emulation
-1. See [Emulation Section](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/7-Playing%20on%20Emulator.md)
+1. See [Emulation Section](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/7A-Emulation.md)
 
 ## Xbox Modding
 * Softmodding: [Coulter Peterson's Tutorial](https://www.youtube.com/watch?v=NchZ-mHqTb0) or [MrMario's Tutorial](https://www.youtube.com/watch?v=FqgQWe_r5I4) utilizing [Rocky5's Softmodding Tool](https://github.com/Rocky5/Xbox-Softmodding-Tool)
@@ -43,7 +43,7 @@ Entries marked in bold are referenced by the guide.
  3. (Website Guide) [SantiagoSaldana's Hackaday Guide for a Teensy Adapter](https://hackaday.io/project/182810/instructions)
  4. (Github) The corresponding [Github Arduino Library](https://github.com/SantiagoSaldana/SBC) for SantiagoSaldana's above Guide
  5. (Github) [DMadison's Arduino Teensy Packages](https://github.com/dmadison/ArduinoXInput_Teensy) also used in the above guide
- 6. (Github) [Faha223's XboxPeripheralUSBTools](https://github.com/faha223/XboxPeripheralLibusbTools/)
+ 6. (Github) **[Faha223's XboxPeripheralUSBTools](https://github.com/faha223/XboxPeripheralLibusbTools/)**
  7. (Frontier Forums) [Dildaria's Elite Dangerous Controller Configuration](https://forums.frontier.co.uk/threads/working-steel-battalion-controller.405175/)
  8. (Website Guide, uses Windows  Test Mode) [Oscar Sebio Cajaraville's Guide](https://medium.com/@oscarsc/how-to-use-the-steel-battalion-controller-on-windows-10-2e21aa8ccd28)
  9. (Github) [kgmonteith's Script for Playing Into the Breach with the Steel Battalion Controller](https://github.com/kgmonteith/ITBSBC)
@@ -58,7 +58,13 @@ Entries marked in bold are referenced by the guide.
  18. (Github) [darkfall's plug-in to use Steel Battalion Controller in Unity3D](https://github.com/darkfall/SteelBattalionUnity)
  19. (Github) [SteelBattalion.NET
  dmanning's .NET Library for using the Steel Battalion Controller with Ustream and communication apps](https://github.com/dmanning23/SteelBattalion.NET)
- 20. (Github) [faha332's repurposing of some of the above projects](https://github.com/faha223/SteelBattalionController)
+ 20. (Github) **[faha332's repurposing of some of the above projects](https://github.com/faha223/SteelBattalionController)**
 
 
 
+
+## Other Tools
+
+* [USB Descriptor Dumper](https://www.thesycon.de/eng/usb_descriptordumper.shtml)
+* [Zadig](https://zadig.akeo.ie/)
+* 
