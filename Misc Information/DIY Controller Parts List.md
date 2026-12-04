@@ -12,7 +12,7 @@
 * KY-040 360° Rotary Encoder 
 
 **Buttons and Keyboard Key Switches**
-Push buttons can be soldered to a solderable breadboard, Key Switches will need a proper circle board designed for the corresponding switch.
+Push buttons can be soldered to a solderable breadboard, Key Switches will need a proper circuit board designed for the corresponding switch.
 
 
 ## 3D Printable Joystick Options
