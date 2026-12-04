@@ -1,4 +1,4 @@
-# Emulation
+# 7A. Emulation
 
 ## Xemu
 - **[Xemu Website](https://xemu.app/)**
