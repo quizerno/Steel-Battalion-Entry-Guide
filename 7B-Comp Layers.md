@@ -1,15 +1,20 @@
 # 7B. Comp Layers
 
-There are currently two compatibility layers for the Steel Battalion.
-
 # Steelbound
 * [Steelbound](https://github.com/Greevee-Lab/Steelbound)
 
-Requiring a Steel Battalion ISO or an XBE, Steelbound is launcher for Steel Battalion created with assistance from AI.
-It features a simple control rebinder for control options.
-
+For Windows. Steelbound is a dedicated launcher for Steel Battalion created with assistance from AI coding, and built on user feedback.
+It can run Steel Battalion from either ISO format or a created XBE directory. 
+It features a simple control rebinder and various graphical options.
 
 # Reduxibox Suite
 * [Reduxibox Suite](https://github.com/Reduximus-Technologies/Reduxibox-Suite)
+For Linux. Reduxibox Suite converts Xbox ISOs into playable executables. Not fully tested with Steel Battalion.
 
-  Reduxibox Suite converts Xbox ISOs into launchable files. 
+# Xboxrecomp
+* [xboxrecomp](https://github.com/sp00nznet/xboxrecomp)
+For Windows, Linux, and MaxOSX. Converts ISOs and XBE into playable executables. Not fully tested with Steel Battalion.
+
+# TitaniumLegion
+* [titanium-legion](https://github.com/AsukaNeo/titanium-legion)
+For Windows. A Steel Battalion recomp based on the above xboxrecomp. Includes a Easy Pilot mode with simplified controls. Not fully tested.
