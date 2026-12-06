@@ -10,7 +10,7 @@ See section: [7A. Emulation ](https://github.com/quizerno/Steel-Battalion-Entry-
 * [HakuX](https://github.com/rfandango/hakuX) - for Android
 
 **Compatibility Layers**
-See section: 7B. Recomps
+See section: 7B. Comp Layers
 * [Steelbound](https://github.com/Greevee-Lab/Steelbound) 
 * [Reduxibox Suite](https://github.com/Reduximus-Technologies/Reduxibox-Suite) - For Linux
 
