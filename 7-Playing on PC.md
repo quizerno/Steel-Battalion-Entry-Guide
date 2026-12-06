@@ -11,7 +11,7 @@ See section: [7A. Emulation ](https://github.com/quizerno/Steel-Battalion-Entry-
 
 **Compatibility Layers**
 See section: 7B. Comp Layers
-* [Steelbound](https://github.com/Greevee-Lab/Steelbound) 
-* [Reduxibox Suite](https://github.com/Reduximus-Technologies/Reduxibox-Suite) - For Linux
+* [Steelbound](https://github.com/Greevee-Lab/Steelbound) - Windows, testing Linux
+* [Reduxibox Suite](https://github.com/Reduximus-Technologies/Reduxibox-Suite) - Linux
 
 
