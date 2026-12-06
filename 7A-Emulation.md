@@ -43,7 +43,7 @@ Here are alternative forks of Xemu, most of them are based on the pre-existing u
 Xemu cannot run XBE files natively.
 To run the altered XBE files described in the Xbox Guide, Xemu must either
 
-1. Be running a modded dashboard and Cerbios (yes you are softmodding an emulator at this point)
+1. Be running a modded dashboard (not Cerbios, but unleashX) (yes you are softmodding an emulator at this point)
 2. Rebuild the ISO file.
 
 Method 1. Softmodding Xemu
