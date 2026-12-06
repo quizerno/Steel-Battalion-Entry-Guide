@@ -55,6 +55,7 @@ Adapters are discussed later on this page.
 ### For the Original Controller 
 You will need:
 * Three Pedals that use linear potentiometers or have had their signals converted to do be linear. They must transmit 3.3 volts.
+  * On the off-chance you only have 2 pedals, if you have a momentary 2 ways switch, you could in theory use that to switching input between the pedals. However 
 * A **Male Mini 6DIN connector with all 6 lines**, only 5 lines are used but a regular PS/2 Cable might not work if it omits two of the lines. This connects to the middle control block.
 * A circuit board or a way to splice cables together.
 See the wiring at the beginning of this page
@@ -69,7 +70,7 @@ You will need:
 
 ## Options for Pedals 
 
-### Rebinding Joystick Axes on a Custom Controller
+### No Pedals / Rebinding Joystick Axes on a Custom Controller
 If you do not wish to use foot pedals or cannnot use foot pedals. 
 With a custom controller you have the option of rebinding leftover analog controls, with options such as:
 
@@ -81,7 +82,7 @@ With a custom controller you have the option of rebinding leftover analog contro
 ### Pedal Sets
 
 Pre-existing pedal sets typically are not sold as stand alone USB devices, they are sold as modules that connect to an existing USB device but some will come with an adapter.
-Here is a list of brands that sell pedal units, with known information.
+Here is a list of brands that sell pedal units, with known information on the specific sets.
 
 |Brand|Potentiometer|Connector Type|Steel Battalion Controller Adapter|USB Adapter|Notes|
 |---|---|---|---|---|---|
