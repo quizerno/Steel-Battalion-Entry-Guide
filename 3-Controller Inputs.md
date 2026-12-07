@@ -189,8 +189,8 @@ When considering your remapped controller or custom controller, here is a simpli
 |Right Block|Analogue Inputs|Digital Inputs|
 |---|---|---|
 | Full Recreation| X-Y Joystick (2)| 13 Buttons
-| Simple Recreation|X-Y Joystick (2)|11 Buttons
-| Notes|| The 3 start-up buttons can be mapped to 1 button
+| Simple Recreation|X-Y Joystick (2)|10 Buttons
+| Notes|| The 3 start-up buttons and Eject can be mapped to 1 button
 
 |Pedal Block|Analogue Inputs|Digital Inputs|
 |---|---|---|
