@@ -145,6 +145,9 @@ Three buttons in 3x1 pattern used during the start-up sequence.
 ### >EJECT-CMD: 
 One Push Button Encased in a safety cover. Used to escape from your VT when it is about to be destroyed, otherwise your progress is erased
 
+**Alternative Parts:** Consolidation The Start-Up and Eject Buttons can be combined into one button. The Eject Button will not do anything until the VT is fully actvated.
+
+
 # PEDAL BLOCK
 <img width="665" height="458" alt="image" src="https://github.com/user-attachments/assets/c7a33850-3c73-4d05-a650-00eb5076e1d5" />
 
@@ -157,6 +160,7 @@ Three analog pedals, spring loaded with 45 degrees of rotation.
 **Alternative Parts:** 
 * Essentially 3 analogue inputs.
 * See [section on the pedals](https://github.com/quizerno/DIY-Steel-Battalion-Controller-Guide/blob/main/5-Custom%20Pedals.md) for a full breakdown of what options you have.,
+
 
 
 
