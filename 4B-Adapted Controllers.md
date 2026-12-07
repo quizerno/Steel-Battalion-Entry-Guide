@@ -39,7 +39,7 @@ Going back to [section 2](https://github.com/quizerno/Steel-Battalion-Entry-Guid
 |Total |Analogue Inputs|Digital Inputs|
 |---|---|---|
 | Full Recreation|8| 62
-| Simple Recreation|7|38
+| Simple Recreation|7|37
 | Notes|| 
 
 
@@ -74,7 +74,7 @@ If you want a semi-accurate recreation of the original game.
 |---|---|---|
 | Left Block|Left Handed Joystick with Hatstick and 4 buttons| Thrustmaster 16000m series
 | Middle Block|Full Length Keyboard| Any keyboard will work, but an RGB keyboard might draw too much power from the adapter board unless you have a HUB
-| Right Block|Right Handed Joystick with NO RECENTERING| Microsoft Sidewinder Force Feedback 2 (With Spring Removed)
+| Right Block|Right Handed Joystick with NO recentering| Microsoft Sidewinder Force Feedback 2 (With Spring Removed)
 | Pedal Block|Three Pedal Controller|Logitech G29
 
 **Budget Configuration**<br />
