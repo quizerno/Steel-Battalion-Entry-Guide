@@ -203,7 +203,7 @@ When considering your remapped controller or custom controller, here is a simpli
 |Total |Analogue Inputs|Digital Inputs|
 |---|---|---|
 | Full Recreation|8| 62
-| Simple Recreation|7|38
+| Simple Recreation|7|37
 | Notes|| 
 
 
