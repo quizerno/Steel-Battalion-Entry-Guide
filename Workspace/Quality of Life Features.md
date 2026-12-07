@@ -9,6 +9,7 @@ Listed from other documentation.
 - A suggested configuration might be **hold alt to have the mouse control the camera** while **middle mouse click re-centers the camera**
 - **Possible Issues:** Check interactions with lock-on
 
+
 ### Dead Zone Sightchange
 
 - Feature based off Steelbound's implimentation. Aiming at boundaries of the screen directs the sightchange in that direction.
@@ -18,6 +19,11 @@ Listed from other documentation.
 
 - The hold modifier should keep the position of the aim at the time the modifier was pressed. This allows the player to relax their arm.
 Once the modifier is released, the aim will switch back to the current position of the joystick, but this can be configured.
+
+## On the Fly Sensitivity
+
+= Allows player to set digital or analog input to determine sensitivity of aim, camera, or rotation.
+
 
 ### Control Assignment and consolidation
 - **List all modifiers or Action-Set Bridges** 
