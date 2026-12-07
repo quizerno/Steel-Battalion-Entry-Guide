@@ -20,9 +20,9 @@ Listed from other documentation.
 - The hold modifier should keep the position of the aim at the time the modifier was pressed. This allows the player to relax their arm.
 Once the modifier is released, the aim will switch back to the current position of the joystick, but this can be configured.
 
-## On the Fly Sensitivity
+### On the Fly Sensitivity
 
-= Allows player to set digital or analog input to determine sensitivity of aim, camera, or rotation.
+- Allows player to set digital or analog input to determine sensitivity of aim, camera, or rotation.
 
 
 ### Control Assignment and consolidation
