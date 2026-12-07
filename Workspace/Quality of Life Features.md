@@ -9,6 +9,11 @@ Listed from other documentation.
 - A suggested configuration might be **hold alt to have the mouse control the camera** while **middle mouse click re-centers the camera**
 - **Possible Issues:** Check interactions with lock-on
 
+### Dead Zone Sightchange
+
+- Feature based off Steelbound's implimentation. Aiming at boundaries of the screen directs the sightchange in that direction.
+- Removes some of the simulation aspects but helpful for people without a secondary joystick or do not have room for modifiers.
+
 ### Aim Hold Modifier
 
 - The hold modifier should keep the position of the aim at the time the modifier was pressed. This allows the player to relax their arm.
