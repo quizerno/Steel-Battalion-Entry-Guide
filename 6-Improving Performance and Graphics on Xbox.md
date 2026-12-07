@@ -26,7 +26,7 @@ Here are several tutorials. All will give a custom dashboard capable of running 
 <img width="566" height="566" alt="image" src="https://github.com/user-attachments/assets/cbe29e1f-73fa-4fe6-8b9c-2f0b0c16911d" />
 
 The original Xbox can actually output HD signals, it just requires an adapter and changing settings in the original dashboard.
-There are many different style of these adapters sold. Do not confuse these with composite to HDMI adapters, they will only try to upscale the composite signal.
+There are many different style of these adapters sold. **Do not confuse these with composite to HDMI adapters**, they will only upscale the composite signal.
 You can also consider building one yourself if you have spare parts ([TechnoOnTop's Tutorial](https://www.youtube.com/watch?v=S8jFJjoIO8s)). A future current project called [OpenXHD](https://consolemods.org/wiki/Xbox:OpenXHD) is also something to consider. 
 
 After you've connected the cable to the Xbox, go to the original Xbox dashboard (NOT your custom one) and enable the signals
@@ -35,7 +35,7 @@ After you've connected the cable to the Xbox, go to the original Xbox dashboard 
 
 
 
-To utilize HDMI signals for **Steel Battalion specifically**, asoftmodded or hard modded Xbox is require. Go down to the section on "Playing Steel Battalion from the Xbox HDD"
+To utilize HDMI signals for **Steel Battalion specifically**, a softmodded or hard modded Xbox is require. Go down to the section on "Playing Steel Battalion from the Xbox HDD"
 
 
 
@@ -47,20 +47,14 @@ In your custom dashboard, go to your network settings and find the Xbox's IP add
 
 
 
-### Dumping Steel Battalion to the Xbox HDD
+### Playing Steel Battalion from the Xbox HDD
 
 https://www.youtube.com/watch?v=HB0sqDRoFe4
 
 https://github.com/KilLo445/extract-xiso-gui
 
 
-
-
-
-Playing Steel Battalion from the Xbox HDD
-Getting Steel Battalion to use those signals requires
-1.
-2.	Enabling higher resolution options from the ORIGINAL Xbox Dashboard (see previous section)
+After higher resolution options from the ORIGINAL Xbox Dashboard (see previous section). 
 3.	Extracting the ISO’s game files to a folder (with XISO)
 4.	FTP connection to the Xbox
 5.	Dumping the game to the Xbox 
@@ -78,6 +72,6 @@ In-Depth Instructions: TBD
 
 
 ## Other additional Xbox Mods that can improve performance.
-* IDE to SSD Adapter: Simple to install but requires building an Xbox drive image.
-* RAM Upgrade: Requires specialized tools
-* CPU Upgrade: Requires specialized tools
+* [IDE to SSD Adapter](http://consolemods.org/wiki/Xbox:Upgrading_your_Hard_Drive/en): Simple to install but requires building an Xbox drive image.
+* [RAM Upgrade](https://consolemods.org/wiki/Xbox:RAM_Upgrade): Requires specialized tools
+* [CPU Upgrade](https://github.com/zzattack/xbox-cpu-interposer/blob/main/guide.md): Requires specialized tools
