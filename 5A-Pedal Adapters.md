@@ -87,9 +87,9 @@ This is a simple direct wiring adapter and only requires two pieces
 * [Logitech's own Racing Adapter](https://www.logitechg.com/en-us/shop/p/racing-adapter.943-000435)
 * [3DRap Adapter](https://3drap.com/products/usb-pedals-adapter-logitech-pc)
 
-**DIY:
-*** [DIY Arduino Leonardo Tutorial by Dave Madison](https://www.partsnotincluded.com/how-to-build-a-diy-logitech-pedals-usb-adapter/), [Video](https://www.youtube.com/watch?v=6Pu1qknGjy4)
-* [Similar Tutorial by amstudio](https://www.youtube.com/watch?v=k5CtXG1rpZg)
-* [Similar Tutorial by GustavoGames](https://www.youtube.com/watch?v=y1NedF7eSfU) (uses AI dubbing)
+**DIY**:
+* [DIY Arduino Leonardo Tutorial by Dave Madison](https://www.partsnotincluded.com/how-to-build-a-diy-logitech-pedals-usb-adapter/), [Video](https://www.youtube.com/watch?v=6Pu1qknGjy4)
+  * [Similar Tutorial by amstudio](https://www.youtube.com/watch?v=k5CtXG1rpZg)
+  * [Similar Tutorial by GustavoGames](https://www.youtube.com/watch?v=y1NedF7eSfU) (uses AI dubbing)
 
 
