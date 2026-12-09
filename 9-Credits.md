@@ -1,6 +1,8 @@
 # Credits
 
-### Community
+## Community
+
+
 |-|-|-
 |---|---|---|
 |**QuantX**|Creator of Project Brain Box and various documentation|
