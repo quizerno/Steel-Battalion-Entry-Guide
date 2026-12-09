@@ -10,7 +10,7 @@ anything non-Steel Battalion anything else it will require reprogramming. The ob
 
 The **HID Host** option. This is more complicated since it requires a separate microcontroller, you are creating a controller and then adapting it, same as with an Adapted Controller. This allows you to create custom controllers that can be used for Xbox Steel Battalion and for PC on whim. The advantage of the DIY option is that you are defining the HID protocol yourself and makes it easier for the adapter to read it.
 
-The **SBC Passthrough Host** options is something I developed with SBCFirm2040-lite with help from Quant's code. You have 2 or more GPIO controllers (OGXBOX-PAD Arduino or SBCFirm2040-lit PICO) plugged into a SBCFirm2040-lit PICO which acts as hub. You can also use an actual Steel Battalion Controller provided you have the usb adapter.
+~~The **SBC Passthrough Host** options is something I developed with SBCFirm2040-lite with help from Quant's code. You have 2 or more GPIO controllers (OGXBOX-PAD Arduino or SBCFirm2040-lit PICO) plugged into a SBCFirm2040-lit PICO which acts as hub. You can also use an actual Steel Battalion Controller provided you have the usb adapter.~~ (WIP)
 
   
 ## DIY-GPIO Set-Up
@@ -33,7 +33,7 @@ DIY Controllers read by an adapter.
 * Additional parts for creating your controller (switches, potentiometers, sensors, etc)
 * Powered USB HUB (only required if you want to attach more than one device)
 
-## DIY-SBC Passthrough Host Set-Up
+## ~~DIY-SBC Passthrough Host Set-Up~~ (WIP)
 <img width="607" height="405" alt="hidcrop sbchub" src="https://github.com/user-attachments/assets/83b24e33-bbb3-4991-bcb8-77555f6188b5" />
 
 Emulated Steel Battalion Devices put into a HUB connected to an adapter. The Xbox cannot natively read USB-Hubs
