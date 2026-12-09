@@ -1,4 +1,4 @@
-# 4B. Adapting Controllers 
+# 4B. Adapted Controllers 
 **(Using Pre-Existing Hardware with a Controller Adapter on Xbox, aka the Host Option)**
 
 This path requires understanding how to parse USB devices, or adapting certain functions to do so.
