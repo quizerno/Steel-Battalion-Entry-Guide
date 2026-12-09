@@ -115,13 +115,15 @@ For the **HID Host Option** or **SBC Passthrough Host** I recommend 1 or 2 HID A
 
 **Joystick**<br/>
 * Arduino Joystick Libraries
+* [FreeJoy](https://github.com/FreeJoy-Team/FreeJoy)
+* [Sim Racing Arduino Libraries](https://github.com/dmadison/Sim-Racing-Arduino)
 * [MMJoy](https://github.com/MMjoy)
+
 
 **Keyboard**<br/>
 * Arduino Keyboard Libraries
 * [QMK firmware](https://qmk.fm/)
 
-As a pr
 
 
 ## Understanding GPIO Inputs and Firmware.
