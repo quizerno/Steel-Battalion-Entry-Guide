@@ -1,7 +1,7 @@
 # 7C. PC Controls
 ## PenguinBox Xemu's Sim Configurator
 
-PenguinBox comes with a Sim Configurator that allows you to bind one or multiple devices to emulate a Steel Battalion controller. 
+PenguinBox comes with a Sim Configurator that allows you to bind one or multiple devices to emulate the Steel Battalion controller. 
 It can also emulate a regular Xbox controller, and there are plans to expand it for other games and emulators.
 
 **How It Works:**
@@ -30,7 +30,7 @@ Attached devices can be divided into two categories
 
 Unique Devices must be defined in the **Device Studio** before they can be added to a rig.
 
-**Device Studio**</br>
+**Device Studio Window**</br>
 The device studio allows you to both define and visualize unique devices. 
   1. First from the dropdown menu you select the device you wish to define.
   2. Then in the image drop down, select a template which best represents the device in question
@@ -38,16 +38,31 @@ The device studio allows you to both define and visualize unique devices.
   4. Then click where that input is located on the image. If the current view does not show the location of that input, you may select another angle.
   5. Repeat from step 3 until all inputs are visualized, then click save.
 
-Click continue:
+Click Continue:
 
 ### 2. Calibrate
 ADD MORE
 This is where the analog inputs of each device are checked.
 From the drop down menu select each of your devices. Test all analog inputs.
+In the case of Steel Battalion, it will pay attention to your joysticks and see if they re-center.
 
 ### 3. Bind Controls
 ADD MORE
 The fun part. Here is where your Rig is shown and you will actually configure your controls.
+You may move each device in the **Rig View** in order to better reflect how it appears in real life.
+The **Emulated Controller view** shows the Steel Battalion controller as will appear to the game.
+
+
+
+
+**Binding Digital Inputs**</br>
+
+**Binding Analog Inputs**</br>
+
+**Quality of Life Features**</br>
+
+
+
 
 From here, you can now **Save Your Game Profile**
 
