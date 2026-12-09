@@ -9,8 +9,8 @@
 <img width="220" height="204" alt="image" src="https://github.com/user-attachments/assets/67a57e8d-1abc-4eb0-9616-f703e49e3347" />
 
 
-Harcroft's Hall-Effect Adapters which use a circuit to convert the logarithmic signals to linear.
-This circuit works with **Thrustmaster pedals** and **Aliexpress GoKart pedals.**
+Harcroft's pedal adapters use a diode voltaqe reduction and op-amp circuit to expand the voltage range of pedals from 0V to 3.3V (or maxixmum supply voltage up to 6V). 
+This circuit works with Thrustmaster pedals, hall effect GoKart style pedals (sold on Aliexpress), and any other analog pedals that put out too small of a voltage range for the Steel Battalion Controller.
  
 Harcroft sells both versions of this adapter for use with the **original controller**. 
 The only significant difference between the two is the input connector on both and the adjustable potentiometers present on the Thrustmaster version.
@@ -23,7 +23,7 @@ Components:
 * 6 x 1N4934 Diodes
 * 1 x 1uf Capacitor
 * 3 x 10K potentiometers
-* 3 x 100 kΩ Resistors
+* 3 x 100 Ω Resistors
 * Solderable breadboard
 
 
