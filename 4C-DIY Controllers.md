@@ -17,6 +17,7 @@ The **HID Host** option. This is more complicated since it requires a separate m
 <img width="607" height="405" alt="hidcrop direct" src="https://github.com/user-attachments/assets/c260270d-04dc-4729-8e29-54ca32ac81b1" />
 
 DIY Inputs into an adapter.
+
 **Hardware**<br/>
 * One microcontroller (Teensy 4.1, HID Arduino, RP2040)
 * Additional parts for creating your controller (switches, potentiometers, sensors, etc)
@@ -27,6 +28,7 @@ using I2C SCL and SDA lines, or using the DIY-SBC Passthrough set-up.
 <img width="607" height="405" alt="hidcrop hid copy" src="https://github.com/user-attachments/assets/6db7aab0-1c86-403c-8354-b885c373c27c" />
 
 DIY Controllers read by an adapter.
+
 **Hardware**<br/>
 * Adapter: One microcontroller (Teensy 4.1 with host or RP2040 with host)
 * Custom HID Devices: At least one additional microcontroller (RP2040 or HID Arduino)
@@ -52,7 +54,7 @@ Going back to [section 2](https://github.com/quizerno/Steel-Battalion-Entry-Guid
 |Total |Analogue Inputs|Digital Inputs|
 |---|---|---|
 | Full Recreation|8| 62
-| Simple Recreation|7|38
+| Simple Recreation|7|37
 | Notes|| 
 
 
