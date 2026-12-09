@@ -9,13 +9,12 @@
 |**Harcroft**|Control adapters, circuitry, and controller recreation|
 |**RazorStoJ**|Community leader|
 |**N68DodgeBoy**|Build documentation, modding tutorials, and feedback assistance 
-|**JayXbox**|Xbox and XBE modding
+|**JayXbox**|Xbox modding and XBE modding
 |**andynumbers**|Pedal research
 |**hardy**|Archival and general assistance
 |**Tenfresh**|Creator of BSBB and Controller Modder
 |**Hunglo90 (Arty)**|Testing and Feedback
 |**QuackJack**|Testing and Feedback
-|**Greeve**|Maintainer of SteelBound
 |**wiredopposite**|Original creator of OGX-Mini
 |**eolvera**|OGXBOX-PAD creator
 
@@ -28,9 +27,16 @@
 |**ShopCreeper**|Driver Handling|
 |**PetalCourt**|3D Graphics|
 
+### Steelbound
+|-|-|-
+|---|---|---|
+|**Greeve**|Maintainer of SteelBound
+|**Zeerust_**|Bug Tracking
 
-**The Original Staff of Steel Battalion**
 
+## The Original Staff
+
+**Steel Battalion**
 ```Manual Design
 Hanshaw Ink & Image
 Marketing
@@ -90,7 +96,7 @@ Director	Hifumi Kouno (Nude Maker)
 
 
 
-**The Original Staff of Steel Battalion: Line of Contact**
+**Steel Battalion: Line of Contact**
 ```
 Original VT Designer	Junji Okubo
 New VT Designer	Sawaki Takeyasu
