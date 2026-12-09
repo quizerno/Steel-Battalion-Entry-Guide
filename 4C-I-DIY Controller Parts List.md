@@ -1,5 +1,5 @@
 
-### DIY Custom Controller Parts
+# 4C-I. DIY Controller Parts List
 
 **Gear Shifter**
 * Futaba 8 Position Slide Switch SP8T
@@ -17,6 +17,7 @@ Push buttons can be soldered to a solderable breadboard, Key Switches will need 
 
 ## 3D Printable Joystick Options
 
+* [olukelo's Joystick Gimbal](https://www.thingiverse.com/thing:2496028)
 * [TheSimNet](https://cults3d.com/en/users/TheSimNet/3d-models)
 * [Akaki](https://www.thingiverse.com/thing:4576634) ([3DCult's link](https://cults3d.com/en/3d-model/game/flight-sim-joystick-with-hall-effect-sensors-and-arduino?__cf_chl_rt_tk=49Emc7d9LhcWv3dNbj4bn_GMIUfOJbNplHWfh1jNwsU-1790873291-1.0.1.1-laGxTOKQfH3miu4HjD_3tMeTHwYchZLg.zSqEBGvW6Y))
   * [Jordankkoyman's remix of the above](https://github.com/jordankooyman/3D-Printed-DIY-Joystick)
