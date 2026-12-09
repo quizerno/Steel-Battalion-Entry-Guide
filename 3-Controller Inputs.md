@@ -81,7 +81,7 @@ A Rotary Dial with 16 positions, 5 of the positions corresponding to a channel.
 |---|---|---|---|---|
 |HQ (Argus)|Supply (Wagon Master)|Ally 1|Ally 2|Ally 3|
 
-**Line of Contact:** Used to change radio signal for communication with HQ or squadmates 
+**Line of Contact:** Used to change radio signal for communication with leader or squadmates 
 |Channel 1 |Channel 2 |Channel 3|Channel 4|Channel 5|
 |---|---|---|---|---|
 |Leader|Ally 1|Ally 2|Ally 3|Ally 4|
