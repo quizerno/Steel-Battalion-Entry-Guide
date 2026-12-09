@@ -37,7 +37,7 @@ The controller itself has about 62 digital inputs and 8 analog inputs. See [sect
 See [this gallery for more images both external and internal](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/Archived%20Files/Controller%20Image%20Gallery.md)
 
 
-* The Left-Center-Right blocks are connected together by IDE cables, which then with brackets are secured with a 3mm hex wrench (61mm long) which can be secured underneath the Center block for safekeeping. 
+* The Left-Center-Right blocks are connected together by IDC cables (not to be confused with IDE), which then with brackets are secured with a 3mm hex wrench (61mm long) which can be secured underneath the Center block for safekeeping. 
 * The pedal block is connected by a modified PS/2 connector which connects to the Center block. From the Center block an Xbox cable connects to the Xbox,
 * Despite its large size, it is not particularly heavy. Weighing only about 17 pounds .
 * With the exception of the joystick buttons, every single button on the controller is lit by an LED.
