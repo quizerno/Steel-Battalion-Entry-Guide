@@ -5,7 +5,7 @@
 |---|---|---|
 |**QuantX**|Creator of Project Brain Box and various documentation|
 |**Ryzee119**|Controller adapter firmware|
-|**faha332/SpecialFred**|Emulation assstance|
+|**faha332/SpecialFred**|Emulation assistance|
 |**Harcroft**|Control adapters, circuitry, and controller recreation|
 |**RazorStoJ**|Community leader|
 |**N68DodgeBoy**|Build documentation, modding tutorials, and feedback assistance 
