@@ -125,10 +125,10 @@ These pedals, however, sometimes use Hall Effect sensors which are not linear. A
 ### 3D Printed Pedals
 There are a multitude of 3D printable options available. These are perfectly fine options as long as you use the Linear potentiometers, these do not need to have the 45 degrees of rotation.
 
-* https://makerworld.com/en/models/1578870-sim-pedals#profileId-2657983
-* https://www.printables.com/model/770673-sim-racing-pedals-with-load-cell
-* https://www.thingiverse.com/thing:4812405
-* https://www.youtube.com/watch?v=I4P86DJPXAc
+* [kevin achkar's Sim Pedals](https://makerworld.com/en/models/1578870-sim-pedals#profileId-2657983)
+* [AndrewB Sim Racing Pedals with Load Cell](https://www.printables.com/model/770673-sim-racing-pedals-with-load-cell)
+* [Racing Padels Rudder for Simulator](https://www.thingiverse.com/thing:4812405)
+* [DIY Sim Racing Pedals (3D Printed)](https://www.youtube.com/watch?v=I4P86DJPXAc)
 
 ### The Digital Option
 If you do not care about the analog precision. You have option of using digital pedal switches or remapping buttons on a joystick, the wiring is the same as the regular pedals.
@@ -136,13 +136,4 @@ This is a quick and cheap method for play, but it gives you far less control ove
 
 <img width="628" height="344" alt="image" src="https://github.com/user-attachments/assets/2fe090e2-6051-40e2-8e81-118e54797482" />
 
-
-### 3D Printing
-
-There are a multitude of 3D printable options available. These are perfectly fine options as long as you use the 10K Type B Linear potentiometers, these do not need to have the 45 degrees of rotation.
-
-* Sim Pedals
-* https://www.printables.com/model/770673-sim-racing-pedals-with-load-cell
-* https://www.thingiverse.com/thing:4812405
-* https://www.youtube.com/watch?v=I4P86DJPXAc
 
