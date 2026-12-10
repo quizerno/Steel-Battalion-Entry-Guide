@@ -141,7 +141,7 @@ This is a quick and cheap method for play, but it gives you far less control ove
 
 There are a multitude of 3D printable options available. These are perfectly fine options as long as you use the 10K Type B Linear potentiometers, these do not need to have the 45 degrees of rotation.
 
-* https://makerworld.com/en/models/1578870-sim-pedals#profileId-2657983
+* Sim Pedals
 * https://www.printables.com/model/770673-sim-racing-pedals-with-load-cell
 * https://www.thingiverse.com/thing:4812405
 * https://www.youtube.com/watch?v=I4P86DJPXAc
