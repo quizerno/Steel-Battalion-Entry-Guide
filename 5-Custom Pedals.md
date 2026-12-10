@@ -55,7 +55,7 @@ Adapters are discussed later on this page.
 ### For the Original Controller 
 You will need:
 * Three Pedals that use linear potentiometers or have had their signals converted to do be linear. They must transmit 3.3 volts.
-  * On the off-chance you only have 2 pedals, if you have a momentary 2 ways switch, you could in theory use that to switching input between the pedals. However 
+  * On the off-chance you only have 2 pedals, if you have a momentary 2 ways switch, you could in theory use that to switching input between the pedals. However this is overcomplicating the issue unless you are out of options.
 * A **Male Mini 6DIN connector with all 6 lines**, only 5 lines are used but a regular PS/2 Cable might not work if it omits two of the lines. This connects to the middle control block.
 * A circuit board or a way to splice cables together.
 See the wiring at the beginning of this page
@@ -66,7 +66,16 @@ You will need:
 * Three Pedals, however you can use two and use a modifier key or switch to third input.
 * While this should be obvious. If the pedals are not already USB devices, you will need microcontroller or adapter to convert them
 
+### DIY GPIO Pedals<br/>
 
+Consult the analog input sections of the these sections depending on your firmware
+
+* [ogx360_t4 GPIO
+](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-I-ogx360_t4.md#gpio-input-configuring)
+* [SBCFirm2040-lite GPIO](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-I-ogx360_t4.md#gpio-input-configuring
+)
+* [OGXBOX-PAD GPIO
+](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-III-OGXBOX-PAD.md#defining-your-inputs)
 
 ## Options for Pedals 
 
@@ -107,9 +116,6 @@ These pedals, however, sometimes use Hall Effect sensors which are not linear. A
 
 <img width="1146" height="489" alt="image" src="https://github.com/user-attachments/assets/41432c9e-959a-4608-a047-b896b9fe84c8" />
 
-
-<img width="3280" height="3364" alt="image" src="https://github.com/user-attachments/assets/d98a4bc3-74e7-4d9b-a9a3-441520692bb8" />
-
 <img width="1121" height="404" alt="image" src="https://github.com/user-attachments/assets/23dd0a4c-8518-4844-96a4-aa73d9e6ab53" />
 
 
@@ -121,27 +127,11 @@ There are a multitude of 3D printable options available. These are perfectly fin
 * https://www.thingiverse.com/thing:4812405
 * https://www.youtube.com/watch?v=I4P86DJPXAc
 
-### The digital option
+### The Digital Option
 If you do not care about the analog precision. You have option of using digital pedal switches or remapping buttons on a joystick, the wiring is the same as the regular pedals.
 This is a quick and cheap method for play, but it gives you far less control over the speed of the VT.
 
-
-
-## DIY GPIO Pedals<br/>
-
-Consult the analog input sections of the these sections depending on your firmware
-
-* [ogx360_t4 GPIO
-](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-I-ogx360_t4.md#gpio-input-configuring)
-* [SBCFirm2040-lite GPIO](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-I-ogx360_t4.md#gpio-input-configuring
-)
-* [OGXBOX-PAD GPIO
-](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/4A-III-OGXBOX-PAD.md#defining-your-inputs)
-
-
-
-
-
+<img width="628" height="344" alt="image" src="https://github.com/user-attachments/assets/2fe090e2-6051-40e2-8e81-118e54797482" />
 
 
 ### 3D Printing
@@ -154,21 +144,5 @@ There are a multitude of 3D printable options available. These are perfectly fin
 * https://www.youtube.com/watch?v=I4P86DJPXAc
 
 
-
-
-<img width="628" height="344" alt="image" src="https://github.com/user-attachments/assets/2fe090e2-6051-40e2-8e81-118e54797482" />
-
 <img width="975" height="404" alt="image" src="https://github.com/user-attachments/assets/903dc332-d521-40c4-b7f0-2974480a3a9a" />
 
-<img width="816" height="404" alt="image" src="https://github.com/user-attachments/assets/fc4a5eea-265b-486e-aa33-03c6e15ccb6e" />
-
-
-
-
-
-
-
-
-
-
-If already using a microcontroller as an adapter, you can hook the pedal outputs to the analogue lines and use GPIO to read the inputs.
