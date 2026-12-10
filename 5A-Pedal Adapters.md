@@ -9,12 +9,12 @@
 <img width="220" height="204" alt="image" src="https://github.com/user-attachments/assets/67a57e8d-1abc-4eb0-9616-f703e49e3347" />
 
 
-Harcroft's pedal adapters use a diode voltaqe reduction and op-amp circuit to expand the voltage range of pedals from 0V to 3.3V (or maxixmum supply voltage up to 6V). 
+Harcroft's pedal adapters use a diode voltage reduction and OP-AMP circuit to expand the voltage range of pedals from 0V to 3.3V (or maxixmum supply voltage up to 6V). 
 This circuit works with Thrustmaster pedals, hall effect GoKart style pedals (sold on Aliexpress), and any other analog pedals that put out too small of a voltage range for the Steel Battalion Controller.
  
 Harcroft sells both versions of this adapter for use with the **original controller**. 
 The only significant difference between the two is the input connector on both and the adjustable potentiometers present on the Thrustmaster version.
-This
+
 
 If you would like to make the circuit and adapter yourself:
 
@@ -22,17 +22,17 @@ Components:
 * 1 x MCP6004-I/P-ND OP-AMP
 * 6 x 1N4934 Diodes
 * 1 x 1uf Capacitor
-* 3 x 10K potentiometers
-* 3 x 100 Ω Resistors
+* 3 x 10K Ω potentiometers
+* 3 x 1K Ω Resistors
 * Solderable breadboard
 
 
 Input:
-* **If adapting the Thrustmaster pedals:** you will need a female RJ-12 cable and follow the wiring.
+* **If adapting the Thrustmaster pedals:** you will need a female RJ-12 "left latch" cable or cut your original cable, and follow the wiring.
 
 <img width="328" height="294" alt="image" src="https://github.com/user-attachments/assets/3acff55c-bbcd-4924-91f4-a9bd55c9db70" />
 
-* **If adapting the GoKart pedals:** you can wire directly to the circuit
+* **If adapting the GoKart style pedals:** you can wire directly to the circuit
 
 Output:
 * **If being used for the original controller:** you will need the Male Mini 6DIN connector as described in section 5.
