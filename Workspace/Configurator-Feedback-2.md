@@ -5,6 +5,7 @@
 * **Linux:** Xbox HDD image needs to be put in ~/Xbox-HDD and then told to look there
 
 * **Request:** Option to turn On/Off hotkeys
+* **Request:** Option to turn hide cursor
 * **ADDED:** Option to turn On/Off click toggling fullscreen (available in kiosk mod)
 * **Request:** New Hotkeys for Displaying/Hiding menu and cursor
 * **Request:** Option Trap cursor to Xemu
