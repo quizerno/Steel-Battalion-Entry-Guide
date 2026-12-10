@@ -89,6 +89,9 @@ With a custom controller you have the option of rebinding leftover analog contro
 
 
 ### Pedal Sets
+<img width="487.5" height="202" alt="image" src="https://github.com/user-attachments/assets/903dc332-d521-40c4-b7f0-2974480a3a9a" />
+
+
 
 Pre-existing pedal sets typically are not sold as stand alone USB devices, they are sold as modules that connect to an existing USB device but some will come with an adapter.
 Here is a list of brands that sell pedal units, with known information on the specific sets.
@@ -142,7 +145,4 @@ There are a multitude of 3D printable options available. These are perfectly fin
 * https://www.printables.com/model/770673-sim-racing-pedals-with-load-cell
 * https://www.thingiverse.com/thing:4812405
 * https://www.youtube.com/watch?v=I4P86DJPXAc
-
-
-<img width="975" height="404" alt="image" src="https://github.com/user-attachments/assets/903dc332-d521-40c4-b7f0-2974480a3a9a" />
 
