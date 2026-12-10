@@ -58,6 +58,10 @@
 Left Block Joystick Connector
 
 
+## Wiring Diagrams
+
+<img width="816" height="404" alt="image" src="https://github.com/user-attachments/assets/fc4a5eea-265b-486e-aa33-03c6e15ccb6e" />
+
 
 ## Sources
 * [Whats Inside Steel Battalion
