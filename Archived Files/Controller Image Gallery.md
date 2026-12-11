@@ -37,6 +37,8 @@
 ### Compression Spring Pedal Mechanism (Blue Controller)
 <img width="752" height="441" alt="image" src="https://github.com/user-attachments/assets/920c7f72-2beb-47f2-a2c2-c93c393f4b9c" />
 
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/cca870da-5a79-4bd7-8819-8f526606f31e" />
+
 
 
 ## Prototypes
