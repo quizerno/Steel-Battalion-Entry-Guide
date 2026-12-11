@@ -115,7 +115,7 @@ Here is a list of brands that sell pedal units, with known information on the sp
 ### DIY Pedal Units
 Go-kart and Industrial Pedals
 Online, there are a couple of cheap options for pedals that are normally intended for non-gaming.<br/>
-These pedals, however, sometimes use Hall Effect sensors which are not linear. Again, Harcroft sells an adapter for this particular model, and has provided schematics if you wish to build it yourself.
+These pedals, however, sometimes use Hall Effect sensors which are not linear. See the  [Adapter Page](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/5A-Pedal%20Adapters.md) for information on converting them.
 
 <img width="1146" height="489" alt="image" src="https://github.com/user-attachments/assets/41432c9e-959a-4608-a047-b896b9fe84c8" />
 
