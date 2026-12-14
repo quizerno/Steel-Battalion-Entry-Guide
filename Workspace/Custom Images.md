@@ -1,3 +1,11 @@
+
+* Throttle, Joystick, Wheel - Get rotational views
+* Pedals do not get rotational views but get separate variants (1,2,3 pedals)
+* Gamepad (2 variants), Gear Shifter, Fightstick - Get one view
+* Simple block layout
+
+
+
 |Element|Type|2D|Isometric|3D|Variants for VR|Notes|Finished|
 |---|---|---|---|---|---|---|---|
 |Button|Input|Yes|Yes|?|Pushed and Resting Variants|
