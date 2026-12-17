@@ -1,9 +1,6 @@
 # Credits
 
 ## Community
-
-
-### The Giants
 |-|-|-
 |---|---|---|
 |**RazorStoJ**|Community leader|
