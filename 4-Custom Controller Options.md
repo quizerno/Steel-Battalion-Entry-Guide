@@ -54,7 +54,7 @@ If you need pedals and want to create your own pedals or need help adapting the 
 
 QuantX's combination controller utilizing two Thrustmaster T16000s, a third party Gear Shifter, Logitech G920 pedals, and a custom board as the middle block.
 
-<img width="652" height="870" alt="image" src="https://github.com/user-attachments/assets/08253b2d-0585-467e-956d-fb97184d3a9f" />
+<img width="326" height="435" alt="image" src="https://github.com/user-attachments/assets/08253b2d-0585-467e-956d-fb97184d3a9f" />
 
 FluffStuff's Emulator set-up utilizing the VBK EVO Gladiator and Omni-throttle and Turtle Beach VelocityOne Rudder Pedals
 
