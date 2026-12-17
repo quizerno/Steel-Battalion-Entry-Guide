@@ -3,25 +3,29 @@
 ## Community
 
 
+### The Giants
 |-|-|-
 |---|---|---|
+|**RazorStoJ**|Community leader|
 |**QuantX**|Creator of Project Brain Box and various documentation|
 |**Ryzee119**|Controller adapter firmware|
 |**faha332/SpecialFred**|Emulation assistance|
 |**Harcroft**|Control adapters, circuitry, and controller recreation|
-|**RazorStoJ**|Community leader|
-|**N68DodgeBoy**|Build documentation, modding tutorials, and feedback assistance 
+|**N68DodgeBoy**|Build documentation, modding and repair tutorials, and feedback assistance 
 |**JayXbox**|Xbox modding and XBE modding
 |**andynumbers**|Pedal research
 |**hardy**|Archival and general assistance
 |**Tenfresh**|Creator of BSBB and Controller Modder
 |**Hunglo90 (Arty)**|Testing and Feedback
 |**QuackJack**|Testing and Feedback
+
+## Controller Firmware Forks
+|---|---|---|
 |**wiredopposite**|Original creator of OGX-Mini
 |**eolvera**|OGXBOX-PAD creator
 
 
-### Controller Configurator
+### PenguinBox Controller Configurator
 |-|-|-
 |---|---|---|
 |**Newerest**|Creator and Coder|
