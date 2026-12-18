@@ -11,7 +11,7 @@
 |**N68DodgeBoy**|Build documentation, modding and repair tutorials, and feedback assistance 
 |**JayXbox**|Xbox modding and XBE modding
 |**andynumbers**|Pedal research
-|**hardy**|Archival and general assistance
+|**hardy**|Archival and general assistance, Tekki Encyclopedia translator
 |**Tenfresh**|Creator of BSBB and Controller Modder
 |**Hunglo90 (Arty)**|Testing and Feedback
 |**QuackJack**|Testing and Feedback
