@@ -8,7 +8,7 @@ See section: [7A. Emulation ](https://github.com/quizerno/Steel-Battalion-Entry-
 * [Cxbx-Reloaded](https://cxbx-reloaded.co.uk/) - Windows
 
 **Compatibility Layers**
-See section: 7B. Comp Layers
+See section: [7B. Comp Layers](https://github.com/quizerno/Steel-Battalion-Entry-Guide/blob/main/7B-Compatibility%20Layers.md)
 * [Steelbound](https://github.com/Greevee-Lab/Steelbound) - Windows, testing Linux
 * [Reduxibox Suite](https://github.com/Reduximus-Technologies/Reduxibox-Suite) - Linux
 
